@@ -1,0 +1,14 @@
+# Environments
+venv/
+__pycache__/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Data (Never push data to GitHub)
+data/raw/
+data/processed/
+
+# OS generated files
+.DS_Store
